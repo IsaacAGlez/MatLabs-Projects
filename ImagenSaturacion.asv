@@ -1,0 +1,4 @@
+T = imread(' AT3_1m4.tif');
+figure; imshow(T); title
+[m,n] = size(T);
+fprintf("Tamaño: %d x %d (dimesión vectorial = %d)\n", m, n, m*n);

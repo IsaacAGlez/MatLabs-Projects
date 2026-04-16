@@ -1,0 +1,11 @@
+T = imread('cameraman.tif');
+G = im2double(T);
+figure; imshow(G); title('Imagen en escala de grises (G)');
+[m,n] = size(G);
+fprintf("Tamaño: %d x %d (dimesión vectorial = %d)\n", m, n, m*n);
+alpha = ;
+T1 = alpha * G;
+T1 = min(max(T1,0),1);
+figure;
+subplot(1,2,1); imshow(G); title('Original');
+subplot(1,2,2); imshow(T1); title('T(G)=/alphaG');

@@ -1,0 +1,11 @@
+T = imread('cameraman.tif');
+G = im2double(T);
+figure; imshow(G); title('Imagen en escala de grises (G)');
+[m,n] = size(G);
+fprintf("Tamaño: %d x %d (dimesión vectorial = %d)\n", m, n, m*n);
+K = (1/9)*ones(3,3);
+G_blur = imfilter(G,K,'replicate');
+figure;
+subplot(1,2,1);imshow(G);
+subplot(1,2,2);imshow(G_blur);
+title('Filtro promedio (Lineal)');
